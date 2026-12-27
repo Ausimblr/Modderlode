@@ -239,4 +239,6 @@ Documents\Electronic Arts\Modderlode\Logs
 
 ---
 
+Please note that I did use AI in the production of this tool!
+
 Modderlode is a fan-made tool. It is not affiliated with or endorsed by Electronic Arts (EA).
